@@ -1,0 +1,16 @@
+{
+  "name": "renu-biome-voice",
+  "version": "1.0.0",
+  "description": "ReNu-Biome Voice AI Agent",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "twilio": "^5.0.4",
+    "ws": "^8.16.0"
+  }
+}
